@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "rii",
+      "name": "getrii",
       "source": "./",
       "description": "Search, save and work on boards in Rii from Claude Code."
     }

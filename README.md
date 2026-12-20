@@ -9,7 +9,7 @@ Connector URL: `https://app.getrii.app/mcp`
 
 ```bash
 claude plugin marketplace add getrii-app/rii-plugin
-claude plugin install rii@getrii
+claude plugin install getrii@getrii
 ```
 
 Then run `/mcp` once and sign in to Rii.
