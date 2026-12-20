@@ -1,0 +1,15 @@
+{
+  "name": "getrii",
+  "description": "The official Rii plugin: your Rii library and boards in Claude Code.",
+  "owner": {
+    "name": "Rii",
+    "url": "https://getrii.app"
+  },
+  "plugins": [
+    {
+      "name": "rii",
+      "source": "./",
+      "description": "Search, save and work on boards in Rii from Claude Code."
+    }
+  ]
+}

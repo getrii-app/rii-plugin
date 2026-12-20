@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "rii": { "type": "http", "url": "https://app.getrii.app/mcp" }
+  }
+}
