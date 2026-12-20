@@ -5,7 +5,7 @@ description: Save to and find things in the user's Rii library (links, files, no
 
 # Rii
 
-Rii is the user's library and whiteboard: links, pictures, videos, PDFs, notes, highlights and boards. Work through the Rii connector's tools (`search`, `read_card`, `save_link`, `create_note`, board tools). If the tools are missing, the connector is not connected: tell the user to connect it (Claude: Settings › Connectors › Rii; Claude Code: `/mcp`, then sign in to Rii) instead of guessing.
+Rii is the user's library and whiteboard: links, pictures, videos, PDFs, notes, highlights and boards. Work through the Rii connector's tools (`search`, `read_card`, `save_link`, `create_note`, board tools). If the tools are missing, the connector is not connected: tell the user to connect Rii in their agent's connector settings and sign in instead of guessing.
 
 ## Find
 

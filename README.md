@@ -1,29 +1,9 @@
 # Rii for AI agents
 
-[Rii](https://getrii.app) is your library for links, pictures, videos, PDFs, notes and boards. This repository connects
-it to your AI tools: one connector (MCP) and one skill. Sign in with your Rii account the first time; nothing else to set up.
+[Rii](https://getrii.app) is your library for links, pictures, videos, PDFs, notes and boards. This plugin connects
+it to your AI tools: one connector and one skill. Sign in with your Rii account the first time; nothing else to set up.
 
-Connector URL: `https://app.getrii.app/mcp`
-
-## Claude Code (connector and skill in one)
-
-```bash
-claude plugin marketplace add getrii-app/rii-plugin
-claude plugin install getrii@getrii
-```
-
-Then run `/mcp` once and sign in to Rii.
-
-## Claude, ChatGPT, Codex, Grok and others
-
-| Tool | How |
-|---|---|
-| Claude (web, desktop, phone) | Settings › Connectors › Add custom connector › `https://app.getrii.app/mcp` |
-| ChatGPT | Settings › Apps & Connectors › Create › `https://app.getrii.app/mcp` |
-| Codex | `codex mcp add rii --url https://app.getrii.app/mcp` |
-| Grok | grok.com › Connectors › New connector › Custom › `https://app.getrii.app/mcp` |
-| Cursor, Gemini CLI and other MCP tools | Add a remote MCP server with the URL above |
-| Only the skill (Codex, Cursor and 40+ agents) | `npx skills add getrii-app/rii-plugin` |
+Setup for Claude, Claude Code, ChatGPT, Codex, Grok and other agents: [getrii.app/docs](https://getrii.app/docs#agenten)
 
 ## What your agent can do
 
